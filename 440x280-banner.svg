@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="platform" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151"/>
+      <stop offset="100%" style="stop-color:#1f2937"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="440" height="280" fill="url(#bg)"/>
+
+  <!-- Game title -->
+  <text x="220" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">Jumping Clawd 🦝</text>
+  <text x="220" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="rgba(255,255,255,0.8)">网页等待时来局跳一跳！</text>
+
+  <!-- Platforms -->
+  <rect x="40" y="180" width="80" height="12" rx="2" fill="url(#platform)"/>
+  <rect x="160" y="150" width="70" height="12" rx="2" fill="url(#platform)"/>
+  <rect x="280" y="120" width="65" height="12" rx="2" fill="url(#platform)"/>
+  <rect x="370" y="95" width="55" height="12" rx="2" fill="url(#platform)"/>
+
+  <!-- Character (Clawd) on first platform -->
+  <g transform="translate(65, 130)">
+    <!-- Body -->
+    <rect x="0" y="0" width="50" height="45" rx="5" fill="#da7756"/>
+    <!-- Eyes -->
+    <rect x="8" y="10" width="12" height="15" rx="2" fill="#000"/>
+    <rect x="30" y="10" width="12" height="15" rx="2" fill="#000"/>
+    <!-- Feet -->
+    <rect x="5" y="45" width="15" height="12" rx="2" fill="#da7756"/>
+    <rect x="30" y="45" width="15" height="12" rx="2" fill="#da7756"/>
+  </g>
+
+  <!-- Jump arc (dotted line) -->
+  <path d="M 90 140 Q 130 60, 190 140" stroke="rgba(255,255,255,0.5)" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+
+  <!-- Features -->
+  <g transform="translate(20, 220)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="11" fill="white">🎮 休闲/挑战模式</text>
+    <text x="150" y="0" font-family="Arial, sans-serif" font-size="11" fill="white">⌨️ 空格蓄力跳跃</text>
+    <text x="300" y="0" font-family="Arial, sans-serif" font-size="11" fill="white">🏆 全球排行榜</text>
+  </g>
+
+  <!-- Score display -->
+  <g transform="translate(350, 15)">
+    <rect x="0" y="0" width="70" height="25" rx="4" fill="rgba(0,0,0,0.3)"/>
+    <text x="35" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">score: 128</text>
+  </g>
+
+  <!-- Bottom tagline -->
+  <text x="220" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="rgba(255,255,255,0.7)">按住空格蓄力 → 松开跳跃 → 得分！</text>
+</svg>
